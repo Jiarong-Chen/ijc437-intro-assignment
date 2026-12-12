@@ -2,7 +2,6 @@
 
 **Jiarong Chen** — Data Science, University of Sheffield
 
-Data Science student at the University of Sheffield, interested in data analysis, data visualisation and machine learning.
 
 ## Skills
 
@@ -14,7 +13,7 @@ Data Science student at the University of Sheffield, interested in data analysis
 
 ## Project description
 
-This project predicts whether a user will click on a news article, using the MIND (Microsoft News Dataset) small training set. Candidate news items from user impression logs are expanded into labelled examples, merged with article titles and abstracts, cleaned, and converted into TF-IDF features. Two logistic regression models are trained and compared: one using titles only, and one using titles plus abstracts. The models are evaluated with accuracy, classification reports, confusion matrices, and ROC-AUC.
+Based on the MIND-small dataset, this project explores the value of predicting user clicks from news headlines alone and whether adding abstracts improves performance. Experiments show that headlines carry a weak click signal, while simply appending abstracts introduces noise and slightly lowers performance. The project implements a leak-free evaluation workflow under class imbalance; future work could incorporate pretrained language models and user behavior features to overcome the limitations of linear models.
 
 ## Code
 
