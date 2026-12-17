@@ -1,6 +1,6 @@
 # IJC437 Introduction to Data Science — Coding Report
 
-**Jiarong Chen** — MSc Data Science, University of Sheffield
+**Jiarong Chen** — MSc Data Science, School of Information, Journalism and Communication, University of Sheffield
 
 ## Project description
 
