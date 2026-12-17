@@ -18,7 +18,7 @@ The data files are not stored in this repository because of their size. The note
 
 ## Video walkthrough
 
-A 3-minute video walkthrough of the report and code will be added here.
+[Video Walkthrough](https://github.com/Jiarong-Chen/ijc437-intro-assignment/releases/download/v1.0/Video.Walkthrough.3.mp4)
 
 
 ## Running the Code
