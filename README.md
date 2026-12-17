@@ -19,3 +19,24 @@ The data files are not stored in this repository because of their size. The note
 ## Video walkthrough
 
 A 3-minute video walkthrough of the report and code will be added here.
+
+
+## Running the Code
+
+The analysis is contained in a single Jupyter notebook, `Intro_Assignment.ipynb`, developed in Google Colab. It can be run either in Colab or in a local Jupyter environment with Python 3.10 or later.
+
+### Installation and Execution
+
+Install the required packages (already available in Colab):
+
+```
+pip install pandas numpy scikit-learn matplotlib seaborn
+```
+
+Download the MIND-small dataset as described in the Data section above and adjust the data file paths in the notebook to point to your copy of `news.tsv` and `behaviors.tsv`. Then open the notebook and run all cells from top to bottom:
+
+```
+jupyter notebook Intro_Assignment.ipynb
+```
+
+Running the notebook end to end reproduces the analysis in the report: data loading and cleaning, TF-IDF feature construction from titles (and abstracts), model training, and evaluation. The full notebook should complete in a few minutes on a typical laptop.
